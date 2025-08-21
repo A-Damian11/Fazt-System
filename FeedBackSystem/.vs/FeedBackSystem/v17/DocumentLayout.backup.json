@@ -1,0 +1,393 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\views\\feedback\\admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:views\\feedback\\admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\views\\feedback\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:views\\feedback\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\views\\feedback\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:views\\feedback\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\migrations\\20250814153549_addadmincompatibilityfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:migrations\\20250814153549_addadmincompatibilityfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\migrations\\20250807154825_updatefeedbackmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:migrations\\20250807154825_updatefeedbackmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\migrations\\20250806214009_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:migrations\\20250806214009_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\migrations\\20250807024441_addrevisadofield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:migrations\\20250807024441_addrevisadofield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\feedbacksystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:feedbacksystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|c:\\users\\usuario\\source\\fazt\\feedbacksystem\\migrations\\20250807034824_createfixedfeedbacktable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E483421-E32F-44E4-A773-0F17BE4E3751}|FeedBackSystem.csproj|solutionrelative:migrations\\20250807034824_createfixedfeedbacktable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAAANwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-06T21:55:02.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:35:56.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T21:35:36.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:34:35.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FeedbackController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Controllers\\FeedbackController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FeedbackController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Controllers\\FeedbackController.cs",
+              "RelativeToolTip": "Controllers\\FeedbackController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:42:06.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Admin.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\Feedback\\Admin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Feedback\\Admin.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\Feedback\\Admin.cshtml*",
+              "RelativeToolTip": "Views\\Feedback\\Admin.cshtml*",
+              "ViewState": "AgIAACEBAAAAAAAAAAAqwEoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T02:46:14.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Feedback.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Models\\Feedback.cs",
+              "RelativeDocumentMoniker": "Models\\Feedback.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Models\\Feedback.cs",
+              "RelativeToolTip": "Models\\Feedback.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:29:11.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\Feedback\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Feedback\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\Feedback\\Create.cshtml",
+              "RelativeToolTip": "Views\\Feedback\\Create.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAowCEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T21:44:19.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\Feedback\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Feedback\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\Feedback\\Details.cshtml",
+              "RelativeToolTip": "Views\\Feedback\\Details.cshtml",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAqwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T18:59:33.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T17:10:50.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T17:18:35.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T18:39:38.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T17:18:44.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T15:23:34.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T16:33:28.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20250814153549_AddAdminCompatibilityFields.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\20250814153549_AddAdminCompatibilityFields.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250814153549_AddAdminCompatibilityFields.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\20250814153549_AddAdminCompatibilityFields.cs",
+              "RelativeToolTip": "Migrations\\20250814153549_AddAdminCompatibilityFields.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAYwJEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T15:35:50.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAIBJwBQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T22:08:40.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250807154825_UpdateFeedbackModel.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\20250807154825_UpdateFeedbackModel.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250807154825_UpdateFeedbackModel.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\20250807154825_UpdateFeedbackModel.cs",
+              "RelativeToolTip": "Migrations\\20250807154825_UpdateFeedbackModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T15:48:25.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250807034824_CreateFixedFeedbackTable.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\20250807034824_CreateFixedFeedbackTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250807034824_CreateFixedFeedbackTable.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\20250807034824_CreateFixedFeedbackTable.cs",
+              "RelativeToolTip": "Migrations\\20250807034824_CreateFixedFeedbackTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T03:48:25.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20250806214009_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\20250806214009_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250806214009_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\20250806214009_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250806214009_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:40:10.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250807024441_AddRevisadoField.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\20250807024441_AddRevisadoField.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250807024441_AddRevisadoField.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\20250807024441_AddRevisadoField.cs",
+              "RelativeToolTip": "Migrations\\20250807024441_AddRevisadoField.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T02:44:43.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T03:37:27.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FeedBackSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\FeedBackSystem.csproj",
+              "RelativeDocumentMoniker": "FeedBackSystem.csproj",
+              "ToolTip": "C:\\Users\\Usuario\\source\\fazt\\FeedBackSystem\\FeedBackSystem.csproj",
+              "RelativeToolTip": "FeedBackSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T21:33:41.796Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

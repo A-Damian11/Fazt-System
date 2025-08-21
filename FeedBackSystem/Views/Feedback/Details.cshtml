@@ -1,0 +1,147 @@
+﻿@model FeedbackSystem.Models.Feedback
+
+<style>
+    .details-card {
+        max-width: 700px;
+        margin: 30px auto;
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+        font-family: Arial, sans-serif;
+    }
+
+    .details-header {
+        background: #000;
+        color: #fff;
+        padding: 14px 20px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .details-body {
+        padding: 20px;
+    }
+
+    .details-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .details-label {
+        font-weight: bold;
+        color: #000;
+    }
+
+    .details-value {
+        color: #333;
+    }
+
+    .btn-dark {
+        background: #000;
+        color: #fff !important;
+        padding: 8px 14px;
+        border: none;
+        border-radius: 6px;
+        text-decoration: none;
+        display: inline-block;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+        .btn-dark:hover {
+            background: #111;
+        }
+
+    .muted {
+        color: #888;
+    }
+</style>
+
+<div class="details-card">
+    <div class="details-header">
+        Detalle del Feedback #@Model.Id
+    </div>
+    <div class="details-body">
+        <div class="details-row">
+            <span class="details-label">Tipo:</span>
+            <span class="details-value">@Model.TipoPrincipal</span>
+        </div>
+        <div class="details-row">
+            <span class="details-label">Detalle:</span>
+            <span class="details-value">@Model.TipoSecundario</span>
+        </div>
+        <div class="details-row">
+            <span class="details-label">Urgencia:</span>
+            <span class="details-value">@Model.NivelUrgencia</span>
+        </div>
+        <div class="details-row">
+            <span class="details-label">Solicitante:</span>
+            <span class="details-value">@Model.Solicitante</span>
+        </div>
+        <div class="details-row">
+            <span class="details-label">Área:</span>
+            <span class="details-value">@Model.Area</span>
+        </div>
+        <div class="details-row" style="flex-direction: column; align-items: flex-start;">
+            <span class="details-label">Descripción:</span>
+            <span class="details-value" style="margin-top:5px;">@Model.Descripcion</span>
+        </div>
+        <div class="details-row">
+            <span class="details-label">Fecha Solicitud:</span>
+            <span class="details-value">@Model.FechaSolicitud.ToString("yyyy-MM-dd HH:mm")</span>
+        </div>
+        <div class="details-row">
+            <span class="details-label">Fecha Completado:</span>
+            <span class="details-value">
+                @(Model.FechaCompletado.HasValue
+                    ? Model.FechaCompletado.Value.ToString("yyyy-MM-dd HH:mm")
+                    : "-")
+            </span>
+        </div>
+
+        <!-- Evidencia -->
+        <div class="details-row" style="flex-direction: column; align-items: flex-start; border-bottom: none;">
+            <span class="details-label">Evidencia:</span>
+
+            @{
+                var path = Model.EvidenciaPath;
+                bool tieneEvidencia = !string.IsNullOrWhiteSpace(path);
+                bool esImagen = tieneEvidencia &&
+                (path.EndsWith(".jpg", StringComparison.OrdinalIgnoreCase) ||
+                path.EndsWith(".jpeg", StringComparison.OrdinalIgnoreCase) ||
+                path.EndsWith(".png", StringComparison.OrdinalIgnoreCase) ||
+                path.EndsWith(".gif", StringComparison.OrdinalIgnoreCase) ||
+                path.EndsWith(".webp", StringComparison.OrdinalIgnoreCase));
+            }
+
+            @if (tieneEvidencia)
+            {
+                <div style="display:flex;align-items:center;gap:12px;margin-top:6px;">
+                    @if (esImagen)
+                    {
+                        <a href="@path" target="_blank" title="Abrir evidencia">
+                            <img src="@path" alt="Evidencia"
+                                 style="width:120px;height:80px;object-fit:cover;border-radius:6px;border:1px solid #ddd;" />
+                        </a>
+                    }
+                    else
+                    {
+                        <span class="muted">Archivo adjunto</span>
+                    }
+                    <a href="@path" target="_blank" class="btn-dark">Ver</a>
+                </div>
+            }
+            else
+            {
+                <span class="muted" style="margin-top:5px;">Sin evidencia</span>
+            }
+        </div>
+
+        <div style="margin-top: 15px;">
+            <a asp-action="Admin" asp-controller="Feedback" class="btn-dark">← Volver</a>
+        </div>
+    </div>
+</div>

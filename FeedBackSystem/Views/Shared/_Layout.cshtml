@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - FaztFeedBack</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/FeedBackSystem.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="feedback-header">
+        <h1 class="brand-title">
+            <span class="brand-left">Fa</span>
+            <svg class="brand-bolt" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M13 2L3 14H11V22L21 10H13V2Z" />
+            </svg>
+            <span class="brand-right">t</span>
+        </h1>
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3" style="padding-top: 30px;">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer style="padding: 15px 0; text-align: center;">
+        <span style="color: #000000;">&copy; 2025 - Fazt System</span>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

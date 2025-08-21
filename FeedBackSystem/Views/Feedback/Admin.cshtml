@@ -1,0 +1,330 @@
+﻿@model List<FeedbackSystem.Models.Feedback>
+
+<link rel="stylesheet" href="~/css/site.css" />
+
+<style>
+    .btn-dark {
+        background: #000;
+        color: #fff !important;
+        padding: 6px 12px;
+        border: none;
+        border-radius: 8px;
+        text-decoration: none;
+        display: inline-block;
+        line-height: 1;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: none;
+        outline: none;
+        appearance: none;
+    }
+
+        .btn-dark:hover {
+            background: #111;
+        }
+
+        .btn-dark:focus, .btn-dark:active {
+            background: #111;
+        }
+
+        .btn-dark.disabled {
+            background: #9aa0a6;
+            pointer-events: none;
+        }
+
+    /* Contenedor centrado */
+    .tabla-contenedor {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        overflow-x: hidden; /* elimina scroll */
+        padding: 0 4px 8px;
+    }
+
+    table.admin {
+        width: 100%;
+        table-layout: fixed; /* reparte columnas */
+        font-size: 0.75rem; /* ~12px */
+        border-collapse: collapse;
+        background: #fff;
+        border-radius: 6px;
+        margin-top: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+        table.admin thead {
+            background: #000;
+            color: #fff;
+        }
+
+        table.admin th,
+        table.admin td {
+            padding: 6px 6px;
+            text-align: left;
+            vertical-align: middle;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        table.admin tbody tr {
+            background: #fff;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Anchos por columna */
+        table.admin th:nth-child(1) {
+            width: 50px;
+        }
+        /* ID */
+        table.admin th:nth-child(2) {
+            width: 80px;
+        }
+        /* Tipo */
+        table.admin th:nth-child(3) {
+            width: 90px;
+        }
+        /* Detalle */
+        table.admin th:nth-child(4) {
+            width: 90px;
+        }
+        /* Urgencia */
+        table.admin th:nth-child(5) {
+            width: 120px;
+        }
+        /* Solicitante */
+        table.admin th:nth-child(6) {
+            width: 120px;
+        }
+        /* Área */
+        table.admin th:nth-child(7) {
+            width: 120px;
+        }
+        /* Fecha Solicitud */
+        table.admin th:nth-child(8) {
+            width: 120px;
+        }
+        /* Fecha Completado */
+        table.admin th:nth-child(9) {
+            width: 90px;
+        }
+        /* Evidencia */
+        table.admin th:nth-child(10) {
+            width: 90px;
+        }
+        /* Estado */
+        table.admin th:nth-child(11) {
+            width: 120px;
+        }
+        /* Acciones */
+
+        table.admin td:nth-child(10),
+        table.admin td:nth-child(11) {
+            white-space: nowrap;
+        }
+
+    .muted {
+        color: #6b7280;
+    }
+
+    .estado-nuevo {
+        color: #d10000;
+        font-weight: 700;
+    }
+
+    .estado-rev {
+        color: #c27b00;
+        font-weight: 700;
+    }
+
+    .estado-comp {
+        color: #138a1a;
+        font-weight: 700;
+    }
+
+    .pagination {
+        margin-top: 10px;
+        text-align: center;
+    }
+
+        .pagination ul {
+            list-style: none;
+            display: inline-flex;
+            gap: 4px;
+            padding: 0;
+            margin: 0;
+            align-items: center;
+        }
+
+    /* Encabezado compacto */
+    h2 {
+        text-align: center;
+        color: #111;
+        margin: 6px 0 4px;
+        font-size: 1.1rem;
+    }
+</style>
+
+<h2>📋 Panel de Administración - Feedbacks</h2>
+
+<div class="tabla-contenedor">
+    <table class="admin">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Tipo</th>
+                <th>Detalle</th>
+                <th>Urgencia</th>
+                <th>Solicitante</th>
+                <th>Área</th>
+                <th>Fecha Solicitud</th>
+                <th>Fecha Completado</th>
+                <th>Evidencia</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (!Model.Any())
+            {
+                <tr>
+                    <td colspan="11" style="text-align:center;" class="muted">No hay registros.</td>
+                </tr>
+            }
+            else
+            {
+                @foreach (var f in Model)
+                {
+                    var esNuevo = !f.Revisado;
+                    var esCompletado = f.Completado;
+                    var estadoTexto = esCompletado ? "Completado" : (esNuevo ? "Nuevo" : "Revisado");
+                    var estadoClase = esCompletado ? "estado-comp" : (esNuevo ? "estado-nuevo" : "estado-rev");
+
+                    <tr>
+                        <td>@f.Id</td>
+                        <td style="text-transform:capitalize;">
+                            @(!string.IsNullOrWhiteSpace(f.TipoPrincipal) ? f.TipoPrincipal : (string.IsNullOrWhiteSpace(f.Tipo) ? "-" : f.Tipo))
+                        </td>
+                        <td style="text-transform:capitalize;">
+                            @(string.IsNullOrWhiteSpace(f.TipoSecundario) ? "-" : f.TipoSecundario)
+                        </td>
+                        <td style="text-transform:capitalize;">
+                            @if (!esCompletado)
+                            {
+                                <form asp-action="SetUrgencia" asp-controller="Feedback" method="post" style="display:inline;">
+                                    <input type="hidden" name="id" value="@f.Id" />
+                                    <select name="nivel" onchange="this.form.submit()" style="padding:4px; border-radius:6px; border:1px solid #ddd; font-size:0.75rem;">
+                                        <option value="">-- Seleccionar --</option>
+                                        @foreach (var nivel in new[] { "Bajo", "Medio", "Alto", "Urgente" })
+                                        {
+                                            <option value="@nivel" selected="@(string.Equals(f.NivelUrgencia, nivel, StringComparison.OrdinalIgnoreCase))">@nivel</option>
+                                        }
+                                    </select>
+                                </form>
+                            }
+                            else
+                            {
+                                @(string.IsNullOrWhiteSpace(f.NivelUrgencia) ? "-" : f.NivelUrgencia)
+                            }
+                        </td>
+                        <td>@(string.IsNullOrWhiteSpace(f.Solicitante) ? "-" : f.Solicitante)</td>
+                        <td>@(string.IsNullOrWhiteSpace(f.Area) ? "-" : f.Area)</td>
+                        <td>
+                            @{
+                                var fechaSol = f.FechaSolicitud != default ? f.FechaSolicitud : f.Fecha;
+                            }
+                            @fechaSol.ToString("yyyy-MM-dd HH:mm")
+                        </td>
+                        <td>
+                            @(f.FechaCompletado.HasValue ? f.FechaCompletado.Value.ToString("yyyy-MM-dd HH:mm") : "-")
+                        </td>
+                        <td>
+                            @if (!string.IsNullOrEmpty(f.EvidenciaPath))
+                            {
+                                <a href="@f.EvidenciaPath" target="_blank" class="btn-dark">Ver</a>
+                            }
+                            else
+                            {
+                                <span class="muted">Sin evidencia</span>
+                            }
+                        </td>
+                        <td>
+                            <a asp-action="Details" asp-controller="Feedback" asp-route-id="@f.Id" class="btn-dark" style="margin-right:4px;">Abrir</a>
+                            <span class="@estadoClase">@estadoTexto</span>
+                        </td>
+                        <td>
+                            @if (!esCompletado)
+                            {
+                                @if (esNuevo)
+                                {
+                                    <form asp-action="MarcarRevisado" asp-controller="Feedback" method="post" style="display:inline;">
+                                        <input type="hidden" name="id" value="@f.Id" />
+                                        <button type="submit" class="btn-dark" style="margin-right:4px;">Revisado</button>
+                                    </form>
+                                }
+                                <form asp-action="MarcarCompletado" asp-controller="Feedback" method="post" style="display:inline;">
+                                    <input type="hidden" name="id" value="@f.Id" />
+                                    <button type="submit" class="btn-dark">Completar</button>
+                                </form>
+                            }
+                            else
+                            {
+                                <span style="color:green; font-weight:700;">✓</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>
+
+@{
+    int page = ViewBag.Page is int p ? p : 1;
+    int totalPages = ViewBag.TotalPages is int tp ? tp : 1;
+    string tipo = ViewBag.Tipo as string ?? string.Empty;
+
+    int start = Math.Max(1, page - 2);
+    int end = Math.Min(totalPages, page + 2);
+}
+
+@if (totalPages > 1)
+{
+    <div class="pagination">
+        <ul>
+            @if (page > 1)
+            {
+                <li><a class="btn-dark" href="@Url.Action("Admin", new { page = 1, tipo = tipo })">« Primero</a></li>
+                <li><a class="btn-dark" href="@Url.Action("Admin", new { page = page - 1, tipo = tipo })">‹ Anterior</a></li>
+            }
+            else
+            {
+                <li><span class="btn-dark disabled">« Primero</span></li>
+                <li><span class="btn-dark disabled">‹ Anterior</span></li>
+            }
+
+            @for (int i = start; i <= end; i++)
+            {
+                if (i == page)
+                {
+                    <li><a class="btn active" style="color:#fff;">@i</a></li>
+                }
+                else
+                {
+                    <li><a class="btn-dark" href="@Url.Action("Admin", new { page = i, tipo = tipo })">@i</a></li>
+                }
+            }
+
+            @if (page < totalPages)
+            {
+                <li><a class="btn-dark" href="@Url.Action("Admin", new { page = page + 1, tipo = tipo })">Siguiente ›</a></li>
+                <li><a class="btn-dark" href="@Url.Action("Admin", new { page = totalPages, tipo = tipo })">Último »</a></li>
+            }
+            else
+            {
+                <li><span class="btn-dark disabled">Siguiente ›</span></li>
+                <li><span class="btn-dark disabled">Último »</span></li>
+            }
+        </ul>
+    </div>
+}
